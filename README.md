@@ -11,7 +11,7 @@
 🚀 Projects
 - DevForge Platform (Team Project)
 - PostgreSQL Database Projects
-- - Machine Learning Projects
+- Machine Learning Projects
 
 🛠 Skills
 - Java
