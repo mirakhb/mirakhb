@@ -21,5 +21,4 @@
 - Spring Boot
 - Git & GitHub
 
-📫 LinkedIn:
-www.linkedin.com/in/mira-khaiitboyeva-b4b8a8390
+📫 LinkedIn:[Mira Khaitiboyeva] (www.linkedin.com/in/mira-khaiitboyeva-b4b8a8390)
