@@ -11,14 +11,11 @@
 🚀 Projects
 - DevForge Platform (Team Project)
 - PostgreSQL Database Projects
-- Machine Learning Projects
 
 🛠 Skills
 - Java
 - Python
 - SQL
 - PostgreSQL
-- Spring Boot
-- Git & GitHub
 
 📫 LinkedIn:[Mira Khaitiboyeva] (www.linkedin.com/in/mira-khaiitboyeva-b4b8a8390)
